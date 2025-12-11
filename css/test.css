@@ -1,0 +1,214 @@
+
+body{
+    background: rgb(237, 242, 248);
+    font-family: "Manrope", sans-serif;
+}
+
+*{
+    margin: 0;
+    padding:0;
+}
+
+p{
+    font-size: 17.5px;
+    color: hsl(0, 4%, 23%);
+}
+
+.pos{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.card{
+    display: flex;
+    background: #fff;
+    border-radius: 10px;
+    max-width: 1200px;
+}
+
+.big-img img{
+    display: block;
+    height: 100%;
+    width: 400px;
+    object-fit: cover;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+}
+
+.text{
+    max-width: 500px;
+    margin-left: 60px;
+}
+
+.text h2{
+    font-size: 28px;
+    margin-top: 40px;
+}
+
+.text p{
+    margin-top: 40px;
+}
+
+
+.prf{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+.prf img{
+    width: 50px;
+    border-radius: 50%;
+
+}
+
+.dev-name{
+    margin-left: 10px;
+    display: flex;
+    line-height: 1.2;
+    margin-bottom: 40px;
+    gap: 10px;
+}
+
+.big-name{
+    font-weight: 700;
+}
+
+.date{
+    margin-top: 10px;
+    color: hsl(212, 23%, 69%);
+}
+
+h2{
+    color: hsl(0, 4%, 23%);
+}
+
+.btn{
+    margin-left: 80px;
+    background: rgb(237, 242, 248);
+    border-radius: 50%;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn img{
+    width: 28px;
+}
+
+.share-box{
+    position: relative;
+    display: inline-block;
+}
+
+.share-popup{
+    position: absolute;
+    bottom: 60px;
+    right: 0;
+    background: hsl(217, 19%, 35%);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 3px;
+
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(10px);
+    transition: opacity .2s ease, transform .2s ease;
+}
+
+.share-popup img{
+    width: 40px;
+    height: 40px;
+    border-radius: 0;
+}
+
+.share-popup.active{
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+@media (max-width: 768px){
+
+    .pos{
+        padding: 20px;
+        align-items: flex-start;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card{
+        flex-direction: column;
+        max-width: 600px;
+    }
+
+    .big-img img{
+        width: 100%;
+        height: 250px;
+        border-radius: 10px 10px 0 0;
+    }
+
+    .dev-name{
+        margin-left: 10px;
+        display: flex;
+        line-height: 1.2;
+        margin-bottom: 20px;
+        gap: 10px;
+    }
+
+    .big-name{
+        font-weight: 700
+    }
+
+    .text{
+        margin-left: 0;
+        padding: 20px 24px 24px;
+        max-width: 100%;
+    }
+
+    .text h2{
+        font-size: 28px;
+        margin-top: 0;
+    }
+
+    .text p{
+        margin-top: 16px;
+        font-size: 15px;
+    }
+
+    .prf{
+        margin-top: 24px;
+    }
+
+    .prf img{
+        width: 40px;
+    }
+
+    .btn{
+        margin-left: 220px;
+        background: rgb(237, 242, 248);
+        border-radius: 50%;
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .btn img{
+        width: 28px;
+    }
+
+
+}
